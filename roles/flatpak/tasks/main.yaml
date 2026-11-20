@@ -32,6 +32,6 @@
 
 - name: Start and enable flatpak-manager service
   ansible.builtin.service:
-    name: flatpak-manager.service
+    name: flatpak-manager.timer
     state: started
     enabled: true
