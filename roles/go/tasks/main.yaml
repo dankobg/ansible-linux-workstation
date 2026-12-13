@@ -15,17 +15,14 @@
     mode: "0755"
   when: go_state == 'latest'
 
-- name: Install go tools
-  become: true
-  become_user: "{{ username }}"
-  ansible.builtin.command:
-    cmd: "go install {{ item }}"
+- name: Install Go tools
+  community.general.golang_package:
+    name: "{{ item }}"
+    state: "{{ go_state }}"
   loop: "{{ go_tools }}"
-  changed_when: (go_tools | length) > 0
 
 - name: Ensure gopath directory removed
   ansible.builtin.file:
     path: "{{ go_gopath_dir }}"
     state: absent
   when: go_state == 'absent'
-

@@ -5,12 +5,12 @@ go_state: latest
 go_gopath_dir: "/home/{{ username }}/.local/share/go"
 
 go_tools:
-  - golang.org/x/tools/gopls@latest
-  - github.com/go-delve/delve/cmd/dlv@latest
-  - golang.org/x/tools/cmd/goimports@latest
-  - github.com/fatih/gomodifytags@latest
-  - github.com/cweill/gotests/gotests@latest
-  - github.com/kisielk/errcheck@latest
-  - github.com/josharian/impl@latest
-  - honnef.co/go/tools/cmd/staticcheck@latest
-  - honnef.co/go/tools/cmd/structlayout@latest
+  - golang.org/x/tools/gopls
+  - github.com/go-delve/delve/cmd/dlv
+  - golang.org/x/tools/cmd/goimports
+  - github.com/fatih/gomodifytags
+  - github.com/cweill/gotests/gotests
+  - github.com/kisielk/errcheck
+  - github.com/josharian/impl
+  - honnef.co/go/tools/cmd/staticcheck
+  - honnef.co/go/tools/cmd/structlayout
